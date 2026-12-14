@@ -9,7 +9,7 @@
 [![New](https://img.shields.io/badge/new_studies-{{new_additions}}-367d78?style=flat-square)](papers/2025-2026-update.md)
 [![Updated](https://img.shields.io/badge/curated-2026--12--11-706183?style=flat-square)](CHANGELOG.md)
 
-[**Read the survey**](https://arxiv.org/abs/2603.07496) · [**Browse all records**](papers/README.md) · [**2025–2026 additions**](papers/2025-2026-update.md) · [**Interactive explorer**](docs/README.md)
+[**Read the survey**](https://arxiv.org/abs/2603.07496) · [**Launch the explorer ↗**](https://epiphanyi.github.io/HAE-Agent-Security/) · [**Browse all records**](papers/README.md) · [**2025–2026 additions**](papers/2025-2026-update.md)
 
 </div>
 
@@ -79,7 +79,7 @@ We prioritize explicit threat assumptions, substantive technical contributions a
 ## Browse and reuse
 
 - [**Complete catalogue**](papers/README.md) · [**New additions**](papers/2025-2026-update.md) · [**Publication updates**](papers/PUBLICATION_UPDATES.md)
-- [**Selection policy**](CURATION.md) · [**Contribution guide**](CONTRIBUTING.md) · [**Interactive explorer**](docs/README.md)
+- [**Selection policy**](CURATION.md) · [**Contribution guide**](CONTRIBUTING.md) · [**Interactive explorer ↗**](https://epiphanyi.github.io/HAE-Agent-Security/) · [**Local preview guide**](docs/README.md)
 
 The source of truth is [`data/papers.json`](data/papers.json). Markdown, CSV, BibTeX and website data are generated from it. A record can carry several tier tags; tier totals overlap.
 
