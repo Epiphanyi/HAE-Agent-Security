@@ -1,0 +1,313 @@
+[
+  {
+    "bibtex_key": "su2025survey",
+    "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+      "authors": [
+        "Hang Su",
+        "Jun Luo",
+        "Chang Liu",
+        "Xiao Yang",
+        "Yichi Zhang",
+        "Yinpeng Dong",
+        "Jun Zhu"
+      ]
+    },
+    "after": {
+      "venue": "IEEE TPAMI 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://doi.org/10.1109/TPAMI.2026.3688650",
+    "note": "IEEE official journal record and Crossref: volume 48, issue 10, pages 11382–11401."
+  },
+  {
+    "bibtex_key": "costa2025fides",
+    "title": "Securing AI Agents with Information-Flow Control",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "Securing AI Agents with Information-Flow Control",
+      "authors": [
+        "Manuel Costa",
+        "Boris Köpf",
+        "Aashish Kolluri",
+        "Andrew Paverd",
+        "Mark Russinovich",
+        "Ahmed Salem",
+        "Shruti Tople",
+        "Lukas Wutschitz",
+        "Santiago Zanella-Béguelin"
+      ]
+    },
+    "after": {
+      "venue": "NeurIPS 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://neurips.cc/virtual/2026/poster/152696",
+    "note": "Official NeurIPS poster and Microsoft Research publication record; not merely author-reported arXiv status."
+  },
+  {
+    "bibtex_key": "dong2025memory",
+    "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+    "before": {
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+      "authors": [
+        "Shen Dong",
+        "Shaochen Xu",
+        "Pengfei He",
+        "Yige Li",
+        "Jiliang Tang",
+        "Tianming Liu",
+        "Hui Liu",
+        "Zhen Xiang"
+      ]
+    },
+    "after": {
+      "venue": "NeurIPS 2025",
+      "year": 2025
+    },
+    "evidence_url": "https://proceedings.nips.cc/paper_files/paper/2025/hash/42a97bbd9844d2bf68596730af80bcdf-Abstract-Conference.html",
+    "note": "Official NeurIPS proceedings page matches title and authors."
+  },
+  {
+    "bibtex_key": "koohestani2025agentguard",
+    "title": "AgentGuard: Runtime Verification of AI Agents",
+    "before": {
+      "venue": "ASEW",
+      "year": 2025,
+      "title": "AgentGuard: Runtime Verification of AI Agents",
+      "authors": [
+        "Roham Koohestani"
+      ]
+    },
+    "after": {
+      "venue": "ASE 2025 Workshops (ASEW)",
+      "year": 2025
+    },
+    "evidence_url": "https://doi.org/10.1109/ASEW67777.2025.00023",
+    "note": "IEEE workshop proceedings and Crossref confirmed; not ASE main conference."
+  },
+  {
+    "bibtex_key": "debenedetti2025defeating",
+    "title": "Defeating Prompt Injections by Design",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "Defeating Prompt Injections by Design",
+      "authors": [
+        "Edoardo Debenedetti",
+        "Ilia Shumailov",
+        "Tianqi Fan",
+        "Jamie Hayes",
+        "Nicholas Carlini",
+        "Daniel Fabian",
+        "Christoph Kern",
+        "Chongyang Shi",
+        "Andreas Terzis",
+        "Florian Tramèr"
+      ]
+    },
+    "after": {
+      "venue": "SaTML 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://doi.org/10.1109/SaTML68715.2026.00040",
+    "note": "Official SaTML program and Crossref proceedings record, pages 587–618."
+  },
+  {
+    "bibtex_key": "xiang2024robustrag",
+    "title": "Certifiably Robust RAG against Retrieval Corruption",
+    "before": {
+      "venue": "Preprint",
+      "year": 2024,
+      "title": "Certifiably Robust RAG against Retrieval Corruption",
+      "authors": [
+        "Chong Xiang",
+        "Tong Wu",
+        "Zexuan Zhong",
+        "David Wagner",
+        "Danqi Chen",
+        "Prateek Mittal"
+      ]
+    },
+    "after": {
+      "venue": "SaTML 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://doi.org/10.1109/SaTML68715.2026.00029",
+    "note": "Official SaTML program and Crossref proceedings record, pages 392–410."
+  },
+  {
+    "bibtex_key": "zhou2025trustrag",
+    "title": "TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "TrustRAG: Enhancing Robustness and Trustworthiness in Retrieval-Augmented Generation",
+      "authors": [
+        "Huichi Zhou",
+        "Kin-Hei Lee",
+        "Zhonghao Zhan",
+        "Yue Chen",
+        "Zhenhao Li",
+        "Zhaoyang Wang",
+        "Hamed Haddadi",
+        "Emine Yilmaz"
+      ]
+    },
+    "after": {
+      "venue": "AAAI 2026 TrustAgent Workshop",
+      "year": 2026
+    },
+    "evidence_url": "https://trustagenticai.github.io/AAAI2026/paper.html",
+    "note": "Official TrustAgent workshop programme, Oral 4. Workshop status retained; no AAAI main-conference rank inherited."
+  },
+  {
+    "bibtex_key": "he2025attention",
+    "title": "To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems",
+      "authors": [
+        "Pengfei He",
+        "Zhenwei Dai",
+        "Xianfeng Tang",
+        "Yue Xing",
+        "Hui Liu",
+        "Jingying Zeng",
+        "Qiankun Peng",
+        "Shrivats Agrawal",
+        "Samarth Varshney",
+        "Suhang Wang",
+        "Jiliang Tang",
+        "Qi He"
+      ]
+    },
+    "after": {
+      "venue": "NeurIPS 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://neurips.cc/virtual/2026/poster/149022",
+    "note": "Official NeurIPS poster page returned HTTP 200 and matches title, complete author list, and abstract; poster date Dec 11, 2026. This takes precedence over contradictory arXiv comments or third-party ACL labels."
+  },
+  {
+    "bibtex_key": "zhou2025corba",
+    "title": "CORBA: Contagious Recursive Blocking Attacks on Multi-Agent Systems Based on Large Language Models",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "CORBA: Contagious Recursive Blocking Attacks on Multi-Agent Systems Based on Large Language Models",
+      "authors": [
+        "Zhenhong Zhou",
+        "Zherui Li",
+        "Jie Zhang",
+        "Yuanhe Zhang",
+        "Kun Wang",
+        "Yang Liu",
+        "Qing Guo"
+      ]
+    },
+    "after": {
+      "venue": "Findings of ACL 2026",
+      "year": 2026
+    },
+    "evidence_url": "https://aclanthology.org/2026.findings-acl.342/",
+    "note": "Official Anthology record confirms authors, title, July 2026, and pages 6899–6908. Findings, not the main ACL track."
+  },
+  {
+    "bibtex_key": "yu2024netsafe",
+    "title": "NetSafe: Exploring the Topological Safety of Multi-agent System",
+    "before": {
+      "venue": "Preprint",
+      "year": 2024,
+      "title": "NetSafe: Exploring the Topological Safety of Multi-Agent Network",
+      "authors": [
+        "Miao Yu",
+        "Shilong Wang",
+        "Guibin Zhang",
+        "Junyuan Mao",
+        "Chenlong Yin",
+        "Qijiong Liu",
+        "Qingsong Wen",
+        "Kun Wang",
+        "Yang Wang"
+      ]
+    },
+    "after": {
+      "venue": "Findings of ACL 2025",
+      "year": 2025
+    },
+    "evidence_url": "https://aclanthology.org/2025.findings-acl.150/",
+    "note": "Official 2025 proceedings PDF, despite misleading 2026 text on an author page; formal title uses singular System."
+  },
+  {
+    "bibtex_key": "lee2024prompt",
+    "title": "Prompt Infection: LLM-to-LLM Prompt Injection within Multi-agent Systems",
+    "before": {
+      "venue": "Preprint",
+      "year": 2024,
+      "title": "Prompt Infection: LLM-to-LLM Prompt Injection within Multi-Agent Systems",
+      "authors": [
+        "Donghyun Lee",
+        "Mo Tiwari"
+      ]
+    },
+    "after": {
+      "venue": "ESORICS 2025 International Workshops",
+      "year": 2026
+    },
+    "evidence_url": "https://link.springer.com/chapter/10.1007/978-3-032-16092-8_28",
+    "note": "Springer official chapter: First Online 01 May 2026; LNCS 16232, pp.511–520; third author Miranda added. This is ESORICS workshops, not the ESORICS main conference. Keep arXiv first-publication date 2024 separately."
+  },
+  {
+    "bibtex_key": "wang2025g",
+    "title": "G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-based Multi-agent Systems",
+    "before": {
+      "venue": "ACL",
+      "year": 2025,
+      "title": "G-Safeguard: A Topology-Guided Security Lens and Treatment on LLM-Based Multi-Agent Systems",
+      "authors": [
+        "Shilong Wang",
+        "Guibin Zhang",
+        "Miao Yu",
+        "Guancheng Wan",
+        "Fanci Meng",
+        "Chongye Guo",
+        "Kun Wang",
+        "Yang Wang"
+      ]
+    },
+    "after": {
+      "venue": "ACL 2025",
+      "year": 2025
+    },
+    "evidence_url": "https://aclanthology.org/2025.acl-long.359/",
+    "note": "Official proceedings confirmed; no novel publication upgrade beyond existing bibliography if already marked ACL 2025."
+  },
+  {
+    "bibtex_key": "patil2025sum",
+    "title": "The Sum Leaks More Than Its Parts: Compositional Privacy Risks and Mitigations in Multi-Agent Collaboration",
+    "before": {
+      "venue": "Preprint",
+      "year": 2025,
+      "title": "The Sum Leaks More Than Its Parts: Compositional Privacy Risks and Mitigations in Multi-Agent Collaboration",
+      "authors": [
+        "Vaidehi Patil",
+        "Elias Stengel-Eskin",
+        "Mohit Bansal"
+      ]
+    },
+    "after": {
+      "venue": "arXiv preprint",
+      "year": 2025
+    },
+    "evidence_url": "https://openreview.net/pdf/360c8259205d6cb98c7e3cf1371ec96c4d12cda3.pdf",
+    "note": "Only an ICLR 2026 under-review PDF was found in the targeted official-source search. No acceptance upgrade made; under review is not accepted."
+  }
+]

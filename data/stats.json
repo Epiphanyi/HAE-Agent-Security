@@ -1,0 +1,23 @@
+{
+  "checked": "2026-12-11",
+  "total": 307,
+  "manuscript_references": 127,
+  "new_additions": 180,
+  "new_since_feb_2026": 123,
+  "published_or_accepted": 194,
+  "new_published_or_accepted": 95,
+  "new_ccf_ab": 76,
+  "tier_counts": {
+    "L1": 139,
+    "L2": 109,
+    "L3": 77,
+    "Context": 58
+  },
+  "duplicates_merged": 0,
+  "publication_status_checks": 13,
+  "spotlight_ids": [
+    "arxiv-2602.20156",
+    "arxiv-2606.05743",
+    "arxiv-2602.15198"
+  ]
+}

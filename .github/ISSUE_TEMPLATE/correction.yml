@@ -1,0 +1,16 @@
+name: Correct a record
+description: Correct metadata, publication status, scope or a broken link.
+title: "[Correction] "
+body:
+  - type: input
+    id: record
+    attributes:
+      label: Stable record ID or paper title
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction with primary evidence
+    validations:
+      required: true
