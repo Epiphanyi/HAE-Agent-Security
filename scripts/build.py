@@ -6,7 +6,7 @@ rows=json.loads((ROOT/'data/papers.json').read_text(encoding='utf-8'))
 old=json.loads((ROOT/'data/stats.json').read_text(encoding='utf-8'))
 new=[r for r in rows if r['origin']=='update']
 stats=dict(checked=old['checked'],total=len(rows),manuscript_references=sum(r['origin']=='manuscript' for r in rows),new_additions=len(new),new_since_feb_2026=sum(r['date_basis']=='first_public' and r['date']>='2026-02-01' for r in new),published_or_accepted=sum(r['status'] in ('published','accepted') for r in rows),new_published_or_accepted=sum(r['status'] in ('published','accepted') for r in new),new_ccf_ab=sum(bool(r['ccf_rank']) for r in new),tier_counts={t:sum(t in r['tiers'] for r in rows) for t in ('L1','L2','L3','Context')},duplicates_merged=old.get('duplicates_merged',0),publication_status_checks=len(json.loads((ROOT/'data/publication_updates.json').read_text(encoding='utf-8'))),spotlight_ids=old.get('spotlight_ids',[]))
-def write(p,s):p.parent.mkdir(exist_ok=True,parents=True);p.write_text(s.strip()+'\n',encoding='utf-8')
+def write(p,s):p.parent.mkdir(exist_ok=True,parents=True);p.write_text(s.strip()+'\n',encoding='utf-8',newline='\n')
 def md(s):return str(s).replace('|','&#124;').replace('\n',' ')
 def listing(subset):
  out=['| Study | Contribution / scope | Status |','|:--|:--|:--|']
@@ -40,7 +40,7 @@ for folder in (ROOT/'data',ROOT/'docs/data'):
  write(folder/'papers.bib','\n\n'.join(r['bibtex'] for r in rows))
  write(folder/'publication_updates.json',json.dumps(updates,ensure_ascii=False,indent=2))
  with (folder/'papers.csv').open('w',encoding='utf-8-sig',newline='') as f:
-  w=csv.DictWriter(f,fieldnames=fields);w.writeheader()
+  w=csv.DictWriter(f,fieldnames=fields,lineterminator='\n');w.writeheader()
   for r in rows:w.writerow({k:('; '.join(r[k]) if k in ('authors','tiers') else json.dumps(r[k],ensure_ascii=False) if k=='evidence' else r.get(k,'')) for k in fields})
 write(ROOT/'docs/data/papers.js','window.HAE_DATA = '+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+';\nwindow.HAE_META = '+json.dumps(stats,ensure_ascii=False)+';')
 print(f"Built {len(rows)} records, {len(new)} additions")

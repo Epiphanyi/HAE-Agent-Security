@@ -7124,10 +7124,10 @@
     "venue": "IEEE TCCN",
     "status": "published",
     "tiers": [
-      "Context"
+      "L3"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
+    "category": "Collective robustness and governance",
+    "kind": "Survey",
     "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
@@ -7144,7 +7144,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Communication and protocols",
     "date_basis": "year_only",
     "first_public_year": 2026,
     "publication_year": 2026,
@@ -9653,10 +9653,10 @@
     "venue": "NeurIPS 2026",
     "status": "published",
     "tiers": [
-      "Context"
+      "L3"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
+    "category": "Collective robustness and governance",
+    "kind": "Defense",
     "summary": "Uses attention-derived trust assessments to distinguish untrustworthy peer messages in multi-agent workflows.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
@@ -9677,7 +9677,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Trust and topology defenses",
     "date_basis": "first_public",
     "first_public_year": 2025,
     "publication_year": 2026,
@@ -10572,11 +10572,12 @@
     "venue": "",
     "status": "preprint",
     "tiers": [
-      "Context"
+      "L1",
+      "L2"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Prompt injection and jailbreaks",
+    "kind": "Adaptive evaluation",
+    "summary": "Tests whether adaptive attackers can bypass proposed indirect-prompt-injection defenses under their stated threat models.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://arxiv.org/abs/2503.00061",
@@ -10592,7 +10593,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Prompt injection defense",
     "date_basis": "first_public",
     "first_public_year": 2025,
     "publication_year": null,
@@ -10727,11 +10728,11 @@
     "venue": "ACL 2025",
     "status": "published",
     "tiers": [
-      "Context"
+      "L3"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Collective robustness and governance",
+    "kind": "Defense",
+    "summary": "Detects suspicious multi-agent communication with graph-based risk analysis and intervenes through targeted edge pruning.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://aclanthology.org/2025.acl-long.359/",
@@ -10751,7 +10752,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Trust and topology defenses",
     "date_basis": "first_public",
     "first_public_year": 2025,
     "publication_year": 2025,
@@ -10998,11 +10999,11 @@
     "venue": "ACL",
     "status": "published",
     "tiers": [
-      "Context"
+      "L1"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Prompt injection and jailbreaks",
+    "kind": "Attack",
+    "summary": "Builds actor-network role-play prompts around harmful goals to expose safety failures under natural distribution shifts.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://doi.org/10.18653/v1/2025.acl-long.1207",
@@ -11018,7 +11019,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Prompt injection and jailbreaks",
     "date_basis": "year_only",
     "first_public_year": 2025,
     "publication_year": 2025,
@@ -11048,11 +11049,11 @@
     "venue": "SaTML",
     "status": "published",
     "tiers": [
-      "Context"
+      "L1"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Prompt injection and jailbreaks",
+    "kind": "Attack",
+    "summary": "Uses an attacker language model to refine black-box jailbreak prompts while querying a target without retained conversation history.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://doi.org/10.1109/satml64287.2025.00010",
@@ -11068,7 +11069,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Prompt injection and jailbreaks",
     "date_basis": "year_only",
     "first_public_year": 2025,
     "publication_year": 2025,
@@ -11346,11 +11347,11 @@
     "venue": "ICLR",
     "status": "published",
     "tiers": [
-      "Context"
+      "L2"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Tool misuse and permissions",
+    "kind": "Benchmark",
+    "summary": "Benchmarks harmful multi-step tool use with task-specific checks in controlled agent environments.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c493d23af93118975cdbc32cbe7323f5-Abstract-Conference.html",
@@ -11366,7 +11367,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Tool misuse",
     "date_basis": "year_only",
     "first_public_year": 2025,
     "publication_year": 2025,
@@ -11967,11 +11968,12 @@
     "venue": "NeurIPS",
     "status": "published",
     "tiers": [
-      "Context"
+      "L1",
+      "L2"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Prompt injection and jailbreaks",
+    "kind": "Benchmark",
+    "summary": "Provides stateful tool tasks for evaluating indirect prompt injection and the security–utility trade-offs of defenses.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://arxiv.org/abs/2406.13352",
@@ -11987,7 +11989,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Prompt injection",
     "date_basis": "first_public",
     "first_public_year": 2024,
     "publication_year": 2024,
@@ -11995,7 +11997,8 @@
     "ccf_edition": "2026",
     "abstract": "",
     "quality_signals": [
-      "Official publication / acceptance"
+      "Official publication / acceptance",
+      "Benchmark / reusable evaluation"
     ],
     "bibtex": "@inproceedings{debenedetti2024agentdojo,\n  title = {{AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents}},\n  author = {Edoardo Debenedetti and Jie Zhang and Mislav Balunović and Luca Beurer-Kellner and Marc Fischer and Florian Tramèr},\n  year = {2024},\n  url = {https://arxiv.org/abs/2406.13352},\n  eprint = {2406.13352},\n  archivePrefix = {arXiv},\n  booktitle = {NeurIPS}\n}"
   },
@@ -12174,11 +12177,11 @@
     "venue": "USENIX Security",
     "status": "published",
     "tiers": [
-      "Context"
+      "L1"
     ],
-    "category": "Background and protocols",
-    "kind": "Manuscript reference",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "category": "Prompt injection and jailbreaks",
+    "kind": "Attack",
+    "summary": "Uses a gradual multi-turn conversation to elicit increasingly harmful responses from a target model.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://arxiv.org/abs/2404.01833",
@@ -12194,7 +12197,7 @@
     "origin": "manuscript",
     "checked": "2026-12-11",
     "reported_venue": "",
-    "subtopic": "Background and foundations",
+    "subtopic": "Prompt injection and jailbreaks",
     "date_basis": "first_public",
     "first_public_year": 2024,
     "publication_year": 2025,
@@ -12326,7 +12329,7 @@
     ],
     "category": "Collusion and coordinated misuse",
     "kind": "Attack",
-    "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
+    "summary": "Examines steganographic communication and the risk of concealed coordination between AI agents.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
     "source_url": "https://arxiv.org/abs/2402.07510",
@@ -15742,14 +15745,14 @@
     "summary": "Supporting reference for the survey’s historical foundations, specifications or terminology.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
-    "source_url": "https://arxiv.org/abs/",
+    "source_url": "https://us.macmillan.com/books/9780374275631/thinkingfastandslow/",
     "arxiv_id": "",
     "doi": "",
     "code_url": "",
     "evidence": [
       {
         "type": "Primary record",
-        "url": "https://arxiv.org/abs/"
+        "url": "https://us.macmillan.com/books/9780374275631/thinkingfastandslow/"
       }
     ],
     "origin": "manuscript",
@@ -15763,7 +15766,7 @@
     "ccf_edition": "",
     "abstract": "",
     "quality_signals": [],
-    "bibtex": "@misc{kahneman2011thinking,\n  title = {{Thinking, Fast and Slow}},\n  author = {Daniel Kahneman},\n  year = {2011},\n  url = {https://arxiv.org/abs/}\n}"
+    "bibtex": "@misc{kahneman2011thinking,\n  title = {{Thinking, Fast and Slow}},\n  author = {Daniel Kahneman},\n  year = {2011},\n  url = {https://us.macmillan.com/books/9780374275631/thinkingfastandslow/}\n}"
   },
   {
     "id": "hardy1988confused",
@@ -15875,14 +15878,14 @@
     "summary": "Supporting reference for the survey’s agent architectures and evaluation settings.",
     "scope": "Part of the manuscript bibliography. Supporting context; not counted as a new security study.",
     "why": "Retained from the reviewed manuscript bibliography.",
-    "source_url": "https://arxiv.org/abs/",
+    "source_url": "https://findingaids.library.cmu.edu/repositories/2/archival_objects/22561",
     "arxiv_id": "",
     "doi": "",
     "code_url": "",
     "evidence": [
       {
         "type": "Primary record",
-        "url": "https://arxiv.org/abs/"
+        "url": "https://findingaids.library.cmu.edu/repositories/2/archival_objects/22561"
       }
     ],
     "origin": "manuscript",
@@ -15898,7 +15901,7 @@
     "quality_signals": [
       "Official publication / acceptance"
     ],
-    "bibtex": "@inproceedings{newell1959report,\n  title = {{Report on a General Problem Solving Program}},\n  author = {Allen Newell and John C Shaw and Herbert A Simon},\n  year = {1959},\n  url = {https://arxiv.org/abs/},\n  booktitle = {IFIP Congress}\n}"
+    "bibtex": "@inproceedings{newell1959report,\n  title = {{Report on a General Problem Solving Program}},\n  author = {Allen Newell and John C Shaw and Herbert A Simon},\n  year = {1959},\n  url = {https://findingaids.library.cmu.edu/repositories/2/archival_objects/22561},\n  booktitle = {IFIP Congress}\n}"
   },
   {
     "id": "turing1950computing",

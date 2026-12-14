@@ -23,6 +23,7 @@ for r in data:
  if r['ccf_rank']:assert r['status'] in ('published','accepted') and not re.search('workshop|findings|asew',r['venue'],re.I)
  for url in [r['source_url'],r['code_url']]+[e['url'] for e in r['evidence']]:
   if url:assert urlsplit(url).scheme in ('http','https') and urlsplit(url).netloc,url
+  if url:assert url not in ('https://arxiv.org/abs/','https://doi.org/'),('Empty identifier',r['id'])
  assert r['bibtex'].count('{')==r['bibtex'].count('}'),r['id']
 for name in ('papers.json','papers.csv','papers.bib','stats.json','publication_updates.json'):
  assert (ROOT/'data'/name).read_bytes()==(ROOT/'docs/data'/name).read_bytes(),name
